@@ -1,8 +1,8 @@
 # Juan José Jiménez Catalán
 
-Aspiring Healthcare IT and Imaging Informatics professional, building practical skills in PACS, DICOM, HL7 v2, Orthanc, Docker, and radiology workflows.
+Aspiring Healthcare IT, Imaging Informatics and Application Support professional, building practical skills in PACS, DICOM, HL7 v2, SQL, APIs and technical troubleshooting.
 
-I create reproducible, synthetic labs to understand how clinical imaging systems exchange patient data, orders, worklists, and images.
+I create reproducible labs using synthetic or public de-identified data to understand clinical imaging workflows, investigate application incidents and verify service recovery.
 
 ## Technical focus
 
@@ -11,6 +11,9 @@ I create reproducible, synthetic labs to understand how clinical imaging systems
 - HL7 v2, MLLP, ACK handling and message validation
 - Modality Worklist (MWL)
 - Orthanc, OHIF Viewer, Docker and Docker Compose
+- PostgreSQL, SQL queries, Python and Flask APIs
+- Postman, HTTP authentication and clinic/role access control
+- VMware Fusion, Ubuntu Linux, systemd and network diagnostics
 - Troubleshooting, testing and technical documentation
 
 ## Featured projects
@@ -31,11 +34,15 @@ Synthetic HL7 v2 radiology workflow with ADT, ORM and ORU messages over MLLP, AC
 
 Integration lab that maps an HL7 ORM^O01 radiology order to an Orthanc DICOM Modality Worklist entry, retrieved by a simulated CT modality using C-FIND.
 
+### [SaaS Support Lab](https://github.com/juanjosejimenezcatalan-boop/saas-support-lab)
+
+Application support lab using PostgreSQL, Python, Flask and Postman. Includes SQL and log investigation, HTTP error diagnosis, clinic and role access restrictions, automated regression checks, and an Ubuntu ARM64 deployment in VMware Fusion with service recovery and snapshot rollback.
+
 ## Approach
 
 All projects use synthetic or public de-identified data only. They are designed as learning environments and are not intended for clinical use.
 
 ## Currently learning
 
-Improving my knowledge of healthcare interoperability, radiology workflows, DICOM networking, HL7 integrations and practical PACS operations.
+Improving my knowledge of healthcare interoperability, practical PACS operations and application support, with a focus on SQL, API troubleshooting, access control and Linux virtual machine administration.
 

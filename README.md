@@ -1,48 +1,19 @@
 # Juan José Jiménez Catalán
 
-Aspiring Healthcare IT, Imaging Informatics and Application Support professional, building practical skills in PACS, DICOM, HL7 v2, SQL, APIs and technical troubleshooting.
+**Medical Imaging Specialist | Quantitative Imaging & Radiomics**
 
-I create reproducible labs using synthetic or public de-identified data to understand clinical imaging workflows, investigate application incidents and verify service recovery.
-
-## Technical focus
-
-- PACS administration and medical imaging workflows
-- DICOM, DICOMweb, C-ECHO, C-STORE and C-FIND
-- HL7 v2, MLLP, ACK handling and message validation
-- Modality Worklist (MWL)
-- Orthanc, OHIF Viewer, Docker and Docker Compose
-- PostgreSQL, SQL queries, Python and Flask APIs
-- Postman, HTTP authentication and clinic/role access control
-- VMware Fusion, Ubuntu Linux, systemd and network diagnostics
-- Troubleshooting, testing and technical documentation
+At the Vall d’Hebron Institute of Oncology (VHIO), I supported preclinical imaging workflows from acquisition and reconstruction to segmentation, quantitative analysis and radiomics. I helped validate imaging protocols, troubleshoot equipment and software, and trained more than 130 researchers, technicians and students.
 
 ## Featured projects
 
-### [PACS / DICOM Lab](https://github.com/juanjosejimenezcatalan-boop/pacs-dicom-lab)
+1. **[Segment Histograms for 3D Slicer](https://github.com/juanjosejimenezcatalan-boop/segment-histograms)**: Compare voxel-intensity distributions across segmentation masks using shared bins, then export counts and percentages to CSV. Includes a synthetic test with known results and a public chest CT example. [68-second demo](https://github.com/juanjosejimenezcatalan-boop/segment-histograms/blob/main/docs/Segment-Histograms-demo-EN.mp4) · [Release and installation](https://github.com/juanjosejimenezcatalan-boop/segment-histograms/releases/tag/v0.3.0).
+2. **[PACS / DICOM Lab](https://github.com/juanjosejimenezcatalan-boop/pacs-dicom-lab)**: Local Orthanc and OHIF setup with DICOMweb queries, persistent storage, and a documented outage and recovery check.
+3. **[HL7-to-DICOM Modality Worklist Lab](https://github.com/juanjosejimenezcatalan-boop/hl7-to-dicom-mwl-lab)**: Convert a synthetic radiology order into an Orthanc worklist entry and verify retrieval from a simulated CT modality.
 
-Local PACS environment using Orthanc, DICOMweb and OHIF Viewer. Includes public de-identified CT data, metadata inspection, persistent storage, API queries and incident recovery.
+## More hands-on labs
 
-### [DICOM Connectivity & Routing Lab](https://github.com/juanjosejimenezcatalan-boop/dicom-connectivity-lab)
+- [DICOM Connectivity & Routing](https://github.com/juanjosejimenezcatalan-boop/dicom-connectivity-lab): Verify connectivity and image transfer between two Orthanc nodes.
+- [HL7 Radiology Workflow](https://github.com/juanjosejimenezcatalan-boop/hl7-radiology-workflow-lab): Validate synthetic radiology messages and inspect acknowledgements over MLLP.
+- [SaaS Support Lab](https://github.com/juanjosejimenezcatalan-boop/saas-support-lab): Reproduce and document support incidents in a fictional imaging portal using Python, SQL, REST and Postman.
 
-Two-node Orthanc lab demonstrating DICOM C-ECHO and C-STORE between a simulated modality and a destination PACS, including an AE Title failure scenario.
-
-### [HL7 Radiology Workflow Lab](https://github.com/juanjosejimenezcatalan-boop/hl7-radiology-workflow-lab)
-
-Synthetic HL7 v2 radiology workflow with ADT, ORM and ORU messages over MLLP, ACK/ERR responses, validation and audit logging.
-
-### [HL7-to-DICOM Modality Worklist Lab](https://github.com/juanjosejimenezcatalan-boop/hl7-to-dicom-mwl-lab)
-
-Integration lab that maps an HL7 ORM^O01 radiology order to an Orthanc DICOM Modality Worklist entry, retrieved by a simulated CT modality using C-FIND.
-
-### [SaaS Support Lab](https://github.com/juanjosejimenezcatalan-boop/saas-support-lab)
-
-Application support lab using PostgreSQL, Python, Flask and Postman. Includes SQL and log investigation, HTTP error diagnosis, clinic and role access restrictions, automated regression checks, and an Ubuntu ARM64 deployment in VMware Fusion with service recovery and snapshot rollback.
-
-## Approach
-
-All projects use synthetic or public de-identified data only. They are designed as learning environments and are not intended for clinical use.
-
-## Currently learning
-
-Improving my knowledge of healthcare interoperability, practical PACS operations and application support, with a focus on SQL, API troubleshooting, access control and Linux virtual machine administration.
-
+These portfolio projects use synthetic or public de-identified data. The interoperability and SaaS projects are local labs, not production deployments. The tools are not validated for clinical use.
